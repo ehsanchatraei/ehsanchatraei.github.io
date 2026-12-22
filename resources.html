@@ -1,6 +1,8 @@
 <!doctype html>
 <html lang="en">
 <head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; object-src 'none'; form-action 'self'; script-src 'self' 'sha256-Jw9UJmYyGTeKkqYt//8IEA0yl4a5mfmT5Lcdof3b9kw='; style-src 'self'; img-src 'self'">
 <script>
   (() => {
     const hash = location.hash.slice(1);
@@ -8,7 +10,6 @@
     location.replace('./' + location.search + '#' + target);
   })();
 </script>
-  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>CV and Credentials | Ehsan Chatraei</title>
   <meta name="description" content="Ehsan Chatraei’s academic CV, research portfolio and professional certificates.">

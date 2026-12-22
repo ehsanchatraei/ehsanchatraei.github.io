@@ -1,6 +1,8 @@
 <!doctype html>
 <html lang="en">
 <head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; object-src 'none'; form-action 'self'; script-src 'self' 'sha256-HFdOpwbb7igysS6WSuVlV73NdfQLuwqydUpi+VttzNo='; style-src 'self' 'unsafe-inline'; img-src 'self'">
 <script>
   (() => {
     const hash = location.hash.slice(1);
@@ -8,7 +10,6 @@
     location.replace('./' + location.search + '#' + target);
   })();
 </script>
-  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Research | Ehsan Chatraei</title>
   <meta name="description" content="Potato nitrogen and yield, hyperspectral spectroscopy, and digital soil mapping research by Ehsan Chatraei.">
